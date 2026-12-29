@@ -1,6 +1,28 @@
 Hackathon Hackers' Personal Websites
 ====================================
 
+**English** | [Italiano](README.it.md)
+
+## About this repository
+
+This is a fork of [HackathonHackers/personal-sites](https://github.com/HackathonHackers/personal-sites), the list of personal websites of the members of the Hackathon Hackers community. The entries were added by the members themselves through pull requests (1,427 commits under more than 600 author names); the fork stops at the upstream commit of 2018-02-08 and adds nothing of its own apart from this section. There is no license file.
+
+The repository contains two lists, both sorted alphabetically by first name, one entry per line in the form "name, URL":
+
+- `README.md`: 651 personal websites.
+- `github.md`: 919 GitHub profiles.
+
+They are useful as a gallery of examples for anyone designing a personal site or a portfolio. The links date from 2018 or earlier, so some of them may no longer work.
+
+The other files serve those who contribute upstream:
+
+- `CONTRIBUTING.md`: the only rule is to keep the lists in alphabetical order.
+- `PULL_REQUEST_TEMPLATE`: the text proposed for pull requests.
+- `hooks/pre-commit`: a Python script that refuses a commit when the entries of `README.md` or `github.md` are out of order.
+- `deploy_hooks.sh`: links the scripts of `hooks/` into `.git/hooks`.
+
+---
+
 Sorted alphabetically by first name. To add yours, please see [the contributing guidelines](CONTRIBUTING.md).
 
 If you'd like to see GitHub profiles, [click here](github.md).
