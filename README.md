@@ -21,6 +21,10 @@ The other files serve those who contribute upstream:
 - `hooks/pre-commit`: a Python script that refuses a commit when the entries of `README.md` or `github.md` are out of order.
 - `deploy_hooks.sh`: links the scripts of `hooks/` into `.git/hooks`.
 
+### Link check
+
+All the links in the Markdown files of this repository were tested automatically on 30 December 2026: 1560 distinct addresses, of which 1196 answered correctly, 318 no longer answered (page not found or domain that no longer exists, tested twice) and 46 could not be verified automatically (the site refuses automated requests, asks for a login or did not answer). For 4 of the links that no longer answered the new address of the same resource was found, checked and put in place of the old one, with the note "link updated on 30 December 2026". The other 314 are marked in the text, right after the link, as no longer valid, with the date and, where one exists, a link to the copy kept by the Internet Archive (269 of 314). Nothing was removed and the other links were left as they are.
+
 ---
 
 Sorted alphabetically by first name. To add yours, please see [the contributing guidelines](CONTRIBUTING.md).
@@ -32,27 +36,27 @@ If you'd like to see GitHub profiles, [click here](github.md).
 - Aashni Shah http://aashni.me
 - Aaron Dancer http://aarondancer.com
 - Aaron Gunderson http://www.agundy.com
-- Aayush Ranaut http://aayush.net
-- Abhinav Kurada http://akurada.tech
+- Aayush Ranaut http://aayush.net _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20240920090359/https://aayush.net/))_
+- Abhinav Kurada http://akurada.tech _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20231204071554/http://akurada.tech/))_
 - Abhinav Rajaseshan http://abhiseshan.me
-- Abhinav Sharma http://excode.me
-- Abhishek Sharma http://abhisheksharma.design
+- Abhinav Sharma http://excode.me _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20220109002007/http://excode.me/))_
+- Abhishek Sharma http://abhisheksharma.design _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20260311130602/http://abhisheksharma.design/))_
 - Abinav Seelan [http://abinavseelan.com](http://abinavseelan.com?utm_source=hackathonHackersGithub)
 - Abody Aljoudi https://chrismatic.io/
-- Achal Varma http://acha.lv/
-- Acho Arnold http://acho.arnold.cf/
+- Achal Varma http://acha.lv/ _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20231004094749/http://acha.lv/))_
+- Acho Arnold http://acho.arnold.cf/ _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20210725060548/https://acho.arnold.cf/))_
 - Adam Circle https://www.adamcircle.com
 - Adam Hamot http://zamn.net
 - Adam McNeilly http://adammcneilly.com
 - Adil Ansari http://ansari.io
-- Adil Virani http://aspv.pw/
+- Adil Virani http://aspv.pw/ _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20241215175909/http://aspv.pw/))_
 - Aditi Mohanty http://aditimohanty.com
 - Adrian Gaw http://www.adriangaw.com
 - Adrienne Tran http://www.adriennetran.com
-- Afonso Praça http://afonsopraca.com.br/
+- Afonso Praça http://afonsopraca.com.br/ _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20211125021402/http://afonsopraca.com.br/))_
 - Ai Onda http://aicecream.com
 - AJ Norton http://ajnorton.com/
-- Ajay Jain https://initajay.me
+- Ajay Jain https://initajay.me _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20211206075226/http://initajay.me/))_
 - Ajay Singh https://about.me/ajay-s
 - Ajit Pawar http://pawar.ca/
 - Akash Patel http://akashp.co
@@ -60,32 +64,32 @@ If you'd like to see GitHub profiles, [click here](github.md).
 - Akhilesh Yarabarla http://yarabarla.com
 - Akshay Dixit http://akshaydixi.me
 - Akul Mehra http://akul.me/
-- Alaina Kafkes http://alainakafk.es
-- Alan Chen http://alanchen.co
+- Alaina Kafkes http://alainakafk.es _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20180808161042/http://alainakafk.es/))_
+- Alan Chen http://alanchen.co _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20240522033726/https://alanchen.co/))_
 - Albert Untung http://albert.wtf
 - Alberto Villalobos http://albertovillalobos.me/
 - Alec Robins http://www.alecrobins.me/
 - Alejandro Rioja http://alejandrorioja.com
-- Alex Cory http://alexcory.com
-- Alex Johnson https://www.alex-johnson.net/
+- Alex Cory http://alexcory.com _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20260116145807/https://alexcory.com/))_
+- Alex Johnson https://www.alex-johnson.net/ _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20240904210021/https://www.alex-johnson.net/))_
 - Alex Koshy http://koshy.co/
 - Alex Strong http://alexfortis.github.io/
-- Alex Wang http://alw231.github.io
+- Alex Wang http://alw231.github.io _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20160929180926/http://alw231.github.io:80/))_
 - Alexander Maru http://alexandermaru.com
 - Alexander Mistakidis http://aamistak.me
 - Ali Karpuzoglu https://alikarpuzoglu.com
-- Alston Lin http://alstonlin.io
+- Alston Lin http://alstonlin.io _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20210805042913/http://alstonlin.io/))_
 - Alvin Deng http://alvindeng.com/
 - Aman Roy http://amanroy.me
 - Amar Prakash Pandey http://amarpandey.me
 - Amber Jain http://amberja.in/
 - Amine Afia https://amineafia.github.io/
 - Amit Chaudhary https://amitness.com
-- Amrit Singh http://singhamrit.me
+- Amrit Singh http://singhamrit.me _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20220109004934/http://singhamrit.me/))_
 - Anantha Natarajan S http://ananth.co.in
 - Anat Gilboa http://anat.me
-- Andras Varga http://avarga.me
-- Andreas Limberopoulos http://www.limbera.com.au
+- Andras Varga http://avarga.me _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20220109005310/http://avarga.me/))_
+- Andreas Limberopoulos http://www.limbera.com.au _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20160206002915/http://www.limbera.com.au:80/))_
 - Andrew Breckenridge http://andrewsb.me
 - Andrew Cui http://andrewcui.com
 - Andrew Dai http://www.andrewdai.co
@@ -95,35 +99,35 @@ If you'd like to see GitHub profiles, [click here](github.md).
 - Andrew Levandoski http://www.andrewlevandoski.com/
 - Andrew Page https://www.andrewpage.me
 - Andrew Q Tran http://andrewqtran.com
-- Andrew Tam http://ahndrewtam.me
-- Andrew Yang http://andrewyang.xyz/
+- Andrew Tam http://ahndrewtam.me _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20211125100514/http://ahndrewtam.me/))_
+- Andrew Yang http://andrewyang.xyz/ _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20201024114514/https://andrewyang.xyz/))_
 - Andy Chen https://amazingandyyy.github.io/
 - Andy Kamath http://andykamath.com
 - Andrew Wong http://andrewwong.xyz/
-- Andy Wong http://andy-wong.ca
+- Andy Wong http://andy-wong.ca _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20190308043051/http://andy-wong.ca:80/))_
 - Aneesh Ashutosh http://aneeshashutosh.com/
 - Anirudh Goel http://anirudhgoel.me
-- Anirudh Veeraragavan https://aniveera.com/
-- Ankit Agrawal http://ankitmaverick.com
+- Anirudh Veeraragavan https://aniveera.com/ _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20191211175244/https://aniveera.com/))_
+- Ankit Agrawal http://ankitmaverick.com _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20180118105912/http://ankitmaverick.com/))_
 - Ankit Sardesai http://ankitsardesai.ca/
 - Ankit Shah https://ankitshah009.github.io/
 - Ankit Sultana http://ankitsultana.com
-- Anthony Sistilli http://anthonysistilli.me
-- Anton Relin http://arelin.me
-- Antonio Marino http://antoniomarino.me
+- Anthony Sistilli http://anthonysistilli.me _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20180107052951/http://anthonysistilli.me/))_
+- Anton Relin http://arelin.me _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20220109011029/http://arelin.me/))_
+- Antonio Marino http://antoniomarino.me _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20220926095116/http://antoniomarino.me/))_
 - Anuraag Yachamaneni http://anuraag.me
 - Anurag Aryan http://anuragaryan.com
 - Anurag Banerjee http://anuragbanerjee.me
-- Anurag Dubey http://anuragdubey.tech
+- Anurag Dubey http://anuragdubey.tech _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20250720032014/http://anuragdubey.tech/))_
 - Anurag El Dorado http://aedorado.github.io/
-- Anya Tran http://anyatran.com
-- Aparajithan Venkateswaran http://aparav.github.io/
+- Anya Tran https://anyatran.com/ _(link updated on 30 December 2026)_
+- Aparajithan Venkateswaran http://aparav.github.io/ _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20221024054657/https://aparav.github.io/))_
 - Ari VanIderstine http://ariari.io
 - Arin Ray http://arinray.me
 - Arjun Bhatnagar http://arjunb.com
 - Arjun Sarode http://asarode.github.io/
-- Arka Ganguli http://arkaganguli.ca/
-- Arnaud Schenk http://arnaudschenk.me
+- Arka Ganguli http://arkaganguli.ca/ _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20171103161658/http://arkaganguli.ca:80/))_
+- Arnaud Schenk http://arnaudschenk.me _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20211213140955/http://arnaudschenk.me/))_
 - Arnav Garg http://arnavgarg.me
 - Arush Shankar http://arush.me
 - Asaph Yuan http://asaphyuan.com
@@ -133,101 +137,101 @@ If you'd like to see GitHub profiles, [click here](github.md).
 - Ashok Koduru https://ashokkoduru.com
 - Ashpan Raskar http://ashpanraskar.com
 - Ashutosh Kumar https://ashutoshanand.com
-- Ashwin Kachhara http://ashwinkachhara.com
-- Athul Atom Vayalinkal http://vayalinkal.com
-- Aury Bwashi http://aurybwashi.me
-- Austin L. Chang http://www.austinlchang.com
+- Ashwin Kachhara http://ashwinkachhara.com _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20170601191438/http://ashwinkachhara.com/))_
+- Athul Atom Vayalinkal http://vayalinkal.com _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20230331122228/http://vayalinkal.com/))_
+- Aury Bwashi http://aurybwashi.me _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20190721230926/https://aurybwashi.me/))_
+- Austin L. Chang http://www.austinlchang.com _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20180912135053/http://austinlchang.com:80/))_
 - Austin Liu http://aliu139.github.io/
-- Avi Kejariwal http://www.avikejariwal.com
-- Avijeet Gupta http://avijeetgupta.me/
+- Avi Kejariwal http://www.avikejariwal.com _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20220109012716/http://www.avikejariwal.com/))_
+- Avijeet Gupta http://avijeetgupta.me/ _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20220109012847/http://avijeetgupta.me/))_
 - Avijeet Sachdev http://avijeets.com
 - Ayush Singh http://ayush1997.github.io
-- Banghua Zhao http://banghuazhao.com/
+- Banghua Zhao http://banghuazhao.com/ _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20190520054228/http://banghuazhao.com/))_
 - Ben Congdon http://benjamincongdon.me/
 - Ben Johnston https://benjdj6.github.io
 - Ben Stobaugh http://helloben.co
 - Ben Weinstein-Raun http://www.benwr.net
 - Ben Williams http://719Ben.com
-- Bernice Go http://bernicewygo.github.io
+- Bernice Go http://bernicewygo.github.io _(link no longer valid as of 30 December 2026)_
 - Berwin Xie http://berwin.io
 - Bilal Majeed http://bilalmajeed.com
-- Bill Guo http://billguocheng.com
+- Bill Guo http://billguocheng.com _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20190820205025/http://billguocheng.com/))_
 - Bo Pace http://bopace.com
 - Brandon Amos http://bamos.github.io
 - Brandon Davis http://subdavis.com
-- Brandon Truong http://hello.brandontruong.com
+- Brandon Truong http://hello.brandontruong.com _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20190102141442/http://hello.brandontruong.com:80/))_
 - Brendan Ryan http://brendanjryan.com/
 - Brent Bovenzi http://bbovenzi.com/
 - Brian Chu www.brianchu.com
 - Brian Chuk http://devchuk.github.io/
 - Brijesh Patel https://about.me/brijeshpatel9
-- Britt Mathis http://bmuk.io
-- Bruno B. Ferrari Faviero http://brunofaviero.com
-- Bryan Garza http://bryangarza.me
+- Britt Mathis http://bmuk.io _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20151003024752/http://bmuk.io:80/))_
+- Bruno B. Ferrari Faviero http://brunofaviero.com _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20201001074631/https://www.brunofaviero.com/))_
+- Bryan Garza http://bryangarza.me _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20211228002131/http://bryangarza.me/))_
 - Caitlin McDonald http://www.caitlinamcdonald.com
 - Camille Considine http://www.camilleconsidine.com
 - Campion Fellin http://campionfellin.com
-- Caroline Hermans http://carolinehermans.com
+- Caroline Hermans http://carolinehermans.com _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20200804134822/http://carolinehermans.com/))_
 - Cary Anderson www.cary.guru
 - Cassidy Williams http://cassidoo.co
 - Chaitanya Bapat https://chaibapchya.github.io
 - Chaitanya Joshi http://chaitanyajoshi.xyz
 - Chandramowli J https://chamow97.github.io/
-- Chaoyi Zha http://cydrobolt.com
+- Chaoyi Zha http://cydrobolt.com _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20171002001741/https://cydrobolt.com/))_
 - Charles Ma https://charlesma4.github.io/
 - Charlie Kingston http://charliekingston.co.uk
 - Charmaine Lee http://www.charmaineklee.com/
-- Cheng Peng http://www.chengpeng.ca
-- Chetan Badhe http://chetanbadhe.me
+- Cheng Peng http://www.chengpeng.ca _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20200802144933/http://www.chengpeng.ca:80/))_
+- Chetan Badhe http://chetanbadhe.me _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20220109015049/http://chetanbadhe.me/))_
 - Chetanya Kandhari http://availchet.github.io/
 - Chinmaya Kr. Patanaik https://pattu777.github.io
-- Chirag Aggarwal http://www.chi6rag.net
+- Chirag Aggarwal http://www.chi6rag.net _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20211222121517/http://www.chi6rag.net/))_
 - Chirag Chauhan http://chiragchauhan.com
-- Chris Bolton http://codeandconfusion.com/
-- Chris Lai http://chrislai.info
+- Chris Bolton http://codeandconfusion.com/ _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20190710022902/http://codeandconfusion.com/))_
+- Chris Lai http://chrislai.info _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20220109015240/http://chrislai.info/))_
 - Chris Lee http://collegefill.com
-- Christian Barcenas http://www.cbarcenas.com/
+- Christian Barcenas http://www.cbarcenas.com/ _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20190118211518/https://www.cbarcenas.com/))_
 - Christina Platt http://christinaplatt.weebly.com
 - Christopher Ngo http://ingochris.tech
-- Christopher Scott http://scottdchris.com
-- Christopher Smith http://cvsmith.me
-- Christopher Su http://christopher.su
+- Christopher Scott http://scottdchris.com _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20201123011559/https://scottdchris.com/))_
+- Christopher Smith http://cvsmith.me _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20211225204730/http://cvsmith.me/))_
+- Christopher Su http://christopher.su _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20260906144521/http://christopher.su/))_
 - Cindy Yu http://cindyyu.com
 - Clayton Brand http://claytonbrand.com
-- Colin Mcillece http://cmacca.github.io
+- Colin Mcillece http://cmacca.github.io _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20170619004036/http://cmacca.github.io:80/))_
 - Connor Smith http://www.connor-a-smith.com
 - Cosi Leone http://cosileone.com/
-- Cyrus Roshan http://cyrusroshan.me
-- Dakota St. Laurent http://stdako.com
-- Dan Appel https://dvappel.me
+- Cyrus Roshan http://cyrusroshan.me _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20211225005411/http://cyrusroshan.me/))_
+- Dakota St. Laurent http://stdako.com _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20160914200602/http://stdako.com:80/))_
+- Dan Appel https://dvappel.me _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20170925234038/http://dvappel.me/))_
 - Dan Fujita http://danfujita.com
-- Dan Landy http://www.danlandy.com
-- Dan Ni http://danielni.me
+- Dan Landy http://www.danlandy.com _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20190919102200/https://danlandy.com/))_
+- Dan Ni http://danielni.me _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20211130080036/http://danielni.me/))_
 - Dan Schlosser http://danrs.ch
 - Dan Zhang www.danzhang.net
-- Dana Lee http://danagilliann.me/
+- Dana Lee http://danagilliann.me/ _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20260807153918/https://danagilliann.me/))_
 - Daniel Barychev http://www.danbarychev.com
 - Daniel C. Eckert http://drakontas.org
-- Daniel Hsing https://arthelon.github.io
+- Daniel Hsing https://arthelon.github.io _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20230307224327/https://arthelon.github.io/))_
 - Daniyar Yeralin http://yeralin.net
-- Danya Baron http://www.danyabaron.com/
+- Danya Baron https://danyabaron.com/ _(link updated on 30 December 2026)_
 - Darion Cassel http://darioncassel.me
-- Darren Gilbert http://darrengilbert.rocks
+- Darren Gilbert http://darrengilbert.rocks _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20220109020402/http://darrengilbert.rocks/))_
 - Darren Tu http://darrentu.github.io
-- Darshan Sharma https://www.darshansharma.me
-- Dave Scott McCarthy https://aslittledesign.com
+- Darshan Sharma https://www.darshansharma.me _(link no longer valid as of 30 December 2026)_
+- Dave Scott McCarthy https://aslittledesign.com _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20220811145637/https://aslittledesign.com/))_
 - Dave Fontenot http://davefont.com
 - David Awad http://davidawad.github.io
-- David BasedMathematician Coven http://davidcoven.me
+- David BasedMathematician Coven http://davidcoven.me _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20241223034356/https://davidcoven.me/))_
 - David da Silva http://dasilvacont.in
-- David Mattia http://www.david-mattia.com
-- David Meza http://www.davidmeza.us
+- David Mattia http://www.david-mattia.com _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20180804160535/http://david-mattia.com/))_
+- David Meza http://www.davidmeza.us _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20220109021122/http://www.davidmeza.us/))_
 - Deepak Pathania http://deepakpathania.github.io
-- Derek Hua http://derekhua.me
+- Derek Hua http://derekhua.me _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20230128040303/http://derekhua.me/))_
 - Devin Soni http://100.github.io/
-- Dhiraj Bodicherla http://dhiraj.me
-- Dhruv Arora http://arora.io
-- Dhruv Ramani https://dhruvramani.github.io/
+- Dhiraj Bodicherla http://dhiraj.me _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20260510212840/http://dhiraj.me/))_
+- Dhruv Arora http://arora.io _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20190820140744/http://www.arora.io/))_
+- Dhruv Ramani https://dhruvramani.github.io/ _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20260509231512/https://dhruvramani.github.io/))_
 - Diana Chang http://DChang87.github.io
 - Diana Zink http://doerhub.com/of/diana
 - Dilpreet Chana http://dschana.com/
@@ -235,35 +239,35 @@ If you'd like to see GitHub profiles, [click here](github.md).
 - Dima Konev http://ezhik.me
 - Dima Vishnevetsky http://www.dimshik.com
 - Dominic Dabish http://www.dominicdabish.com/
-- Dylan McIntyre http://dmcintyre.net
-- Elad Keyshawn http://eladkeyshawn.tk/
+- Dylan McIntyre http://dmcintyre.net _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20151031155059/http://dmcintyre.net:80/))_
+- Elad Keyshawn http://eladkeyshawn.tk/ _(link no longer valid as of 30 December 2026)_
 - Eli White http://eli-white.com
 - Elisha Lai https://elailai94.surge.sh
 - Elissa Shevinsky http://elissashevinsky.com
-- Eric Bachmeier http://ericbachmeier5.github.io
+- Eric Bachmeier http://ericbachmeier5.github.io _(link no longer valid as of 30 December 2026)_
 - Eric Lee http://thecreedo.github.io
 - Eric Song http://ericsong.io
 - Eric Zinnikas https://ericz.com
-- Ethan Richardson http://richardsonethan.me
+- Ethan Richardson http://richardsonethan.me _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20170913133609/http://richardsonethan.me/))_
 - Eugene Cheung www.echeung.me
 - Ezekiel Kigbo http://eakigbo.me
 - Ezequiel França http://ezefranca.com
-- Fahad Ahmad http://www.fahadahmad.me
+- Fahad Ahmad http://www.fahadahmad.me _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20220109022254/http://www.fahadahmad.me/))_
 - Faiz Ahmad http://faiz.io
-- Fan Zhang http://thefanzhang.com
+- Fan Zhang http://thefanzhang.com _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20250406193415/http://thefanzhang.com/))_
 - Fisher Adelakin http://fisheradelakin.com/
 - Fletcher Richman http://fletcher.io
-- Frank Cash http://hackerqueue.herokuapp.com
+- Frank Cash http://hackerqueue.herokuapp.com _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20190913091352/http://hackerqueue.herokuapp.com:80/))_
 - Freddie Vargus https://freddiev4.github.io
 - Gagan Deep http://www.gagandeep.me/
-- Gagik Movsisyan http://gagikm.com
-- Ganesh Swamypillai http://iotenthu.com
+- Gagik Movsisyan http://gagikm.com _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20240114055847/http://gagikm.com/))_
+- Ganesh Swamypillai http://iotenthu.com _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20200216184321/http://iotenthu.com:80/))_
 - Gangeshwar Krishnamurthy http://gangeshwark.com/
-- Gary-Yau Chan http://garyyauchan.com
-- Gautam Mittal http://www.gautam.cc
+- Gary-Yau Chan http://garyyauchan.com _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20220930214452/http://www.garyyauchan.com/))_
+- Gautam Mittal http://www.gautam.cc _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20220109022936/https://gautam.cc/))_
 - Gautham Santhosh https://gauthamzz.github.io
 - George Lee http://georgel.ee
-- Gibran Garcia http://gibrangarcia.me
+- Gibran Garcia http://gibrangarcia.me _(link no longer valid as of 30 December 2026)_
 - Gordon Zheng http://gordn.org/
 - Gourav Suri https://thegenuinegourav.github.io/
 - Grant Park http://www.grant.ai
@@ -273,18 +277,18 @@ If you'd like to see GitHub profiles, [click here](github.md).
 - Gur Raunaq Singh http://raunaq.me
 - Gurnoor Singh https://gurnoorsingh.com
 - Gyan Lakhwani http://gyanl.com
-- Hamza Khan https://hamzakhan.org
+- Hamza Khan https://hamzakhan.org _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20230529015438/http://www.hamzakhan.org/))_
 - Harris Christiansen http://harrischristiansen.com
-- Harry Gogonis http://hgogonis.me
-- Harsh Vardhan http://royalharsh.github.io
-- Harshay Shah http://harshay.me
-- Harshit Budhraja http://harshitbudhraja.snustudents.in
+- Harry Gogonis http://hgogonis.me _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20201020051558/http://hgogonis.me/))_
+- Harsh Vardhan http://royalharsh.github.io _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20160429140506/http://royalharsh.github.io:80/))_
+- Harshay Shah http://harshay.me _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20260809070241/https://harshay.me/))_
+- Harshit Budhraja http://harshitbudhraja.snustudents.in _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20180321162926/http://harshitbudhraja.snustudents.in:80/?))_
 - Harvey Chan http://harveychan.net/
 - Hassan Nadeem http://HassanNadeem.com
-- Hayden Lee http://haydenlee.io/
+- Hayden Lee http://haydenlee.io/ _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20260212193238/https://haydenlee.io/))_
 - Henry Millison http://henrymillison.com
 - Hiten Sharma http://htadg.github.io/
-- Hitesh kaushik http://hiteshkaushik28.github.io
+- Hitesh kaushik http://hiteshkaushik28.github.io _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20220109024236/https://hiteshkaushik28.github.io/))_
 - Hugh Rawlinson http://hughrawlinson.me/
 - Hunter Larco http://larcolabs.com
 - Hussain Abbas http://hussainabbas.com
@@ -293,23 +297,23 @@ If you'd like to see GitHub profiles, [click here](github.md).
 - Ian Macalinao http://ian.pw
 - Ian Webster http://www.ianww.com
 - Ibrahim Ahmed http://iahmed.me
-- Ignacio Alonso http://ignacioalonso.me
+- Ignacio Alonso http://ignacioalonso.me _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20150801162935/http://ignacioalonso.me/))_
 - Iheanyi Ekechukwu http://iheanyi.com
 - Isaac Addis https://isaacaddis.github.io/
 - Isaac Gluck http://isaacgluck.com
 - Ismael Rodriguez http://ismaelrh.com
-- Jack Fischer http://jackfischer.me
+- Jack Fischer http://jackfischer.me _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20211127103822/http://jackfischer.me/))_
 - Jack Korbin www.lykpic.com
 - Jack Lamberti http://jacklamberti.com
-- Jack McGrath http://handsome.rocks
+- Jack McGrath http://handsome.rocks _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20211204143723/http://handsome.rocks/))_
 - Jack Wearden https://www.jackwearden.co.uk
 - Jacob Jenkins http://jacobejenkins.com
 - Jairam Patel http://jairampatel.com/
 - James Billingham http://jamesbillingham.com
 - James Kao http://jameskao.me
 - James Liu https://jamesliu.ca
-- James Vyas http://jimivyas.me
-- Jamone Kelly http://jamonek.com/
+- James Vyas http://jimivyas.me _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20170913005642/http://jimivyas.me/))_
+- Jamone Kelly http://jamonek.com/ _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20250922073725/https://jamonek.com/))_
 - Jason Du http://dujason.com/
 - Jason Liu http://jxnl.co
 - Jason Park http://jasonpark.me
@@ -318,21 +322,21 @@ If you'd like to see GitHub profiles, [click here](github.md).
 - Jay Kamat http://jgkamat.github.io
 - Jay Mo http://jaymo.me/
 - Jaylen Wimbish http://www.jaylenwimbish.com/
-- Jeffrey Lin http://linjeffrey.me
-- Jennifer Apacible http://apacible.us/
+- Jeffrey Lin http://linjeffrey.me _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20211210133705/http://linjeffrey.me/))_
+- Jennifer Apacible http://apacible.us/ _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20220109030434/http://apacible.us/))_
 - Jennifer Tran https://jennifertran.github.io/
 - Jeremiah Parrack https://jeremiahlukus.github.io
 - Jeremy Cantu https://jac21.github.io/
-- Jeremy Meyer http://jeremymeyer.us
+- Jeremy Meyer http://jeremymeyer.us _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20150430034428/http://jeremymeyer.us:80/))_
 - Jerica Huang http://jericahuang.com
 - Jerrick Davis http://jerrick.us
-- Jess DeJong https://jessdejong.github.io
+- Jess DeJong https://jessdejong.github.io _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20220109030906/https://jessdejong.github.io/))_
 - Jesse Chand http://jessechand.com
 - Jesse Collins http://jtcollins.me
-- Jessica Chang http://jessmchang.com
+- Jessica Chang http://jessmchang.com _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20210918021939/http://www.jessmchang.com/))_
 - Jevin Sidhu http://jevinsidhu.com
-- Jia Wei http://jiaw.me
-- Jian Wei Chuah http://jianweichuah.com
+- Jia Wei http://jiaw.me _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20200223203028/http://jiaw.me:80/))_
+- Jian Wei Chuah http://jianweichuah.com _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20250620225834/http://jianweichuah.com/))_
 - Jing Xiao http://www.notajingoist.com/index.html
 - Joe Duncko http://joeduncko.com/
 - Jonathan Almeida http://jonalmeida.com
@@ -340,10 +344,10 @@ If you'd like to see GitHub profiles, [click here](github.md).
 - Jordan Arnesen www.byjor.com
 - Joseph Khawly http://josephkhawly.com/
 - Joseph Milla https://josephmilla.com/
-- Joseph Pena https://josephpena.me/
+- Joseph Pena https://josephpena.me/ _(link no longer valid as of 30 December 2026)_
 - Josh Snider https://www.joshuasnider.com/
 - Josica Ganesamurthy http://www.josica.me
-- Joshua Cockrell http://joshuakcockrell.com/
+- Joshua Cockrell http://joshuakcockrell.com/ _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20220109032109/http://joshuakcockrell.com/))_
 - Joshua Raichur http://joshuaraichur.com/
 - Juan Chomali http://jchomali.com
 - Junhson Jean-Baptiste http://junhsonjb.com/
@@ -352,109 +356,109 @@ If you'd like to see GitHub profiles, [click here](github.md).
 - Justin Bleuel http://justinbleuel.github.io
 - Justin Borromeo http://justinborromeo.github.io
 - Justin Cano http://jcano.me
-- Justin Chan http://justinthec.me
+- Justin Chan http://justinthec.me _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20220109032638/http://justinthec.me/))_
 - Justin Kuang http://justinkuang.com
 - Justin Paulin http://justinpaulin.com
 - Justin Yang http://y4ng.com
 - Kamesh Vedula http://kameshvedula.com
-- Karan Goel http://www.goel.im
+- Karan Goel http://www.goel.im _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20181222194422/http://www.goel.im:80/))_
 - Karan Shah www.karanprime.com
-- Karan Sharma http://karansh.me/
+- Karan Sharma http://karansh.me/ _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20220109033057/http://karansh.me/))_
 - Karel Vuong http://karel.ca
 - Karthikeyan NG http://www.intrepidkarthi.com
-- Kaustav Haldar http://kaustavha.github.com
-- Keaton Okkonen http://keatco.de
-- Kenneth Schnall https://kensch.com
+- Kaustav Haldar http://kaustavha.github.com _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20130322052214/http://kaustavha.github.com:80/))_
+- Keaton Okkonen http://keatco.de _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20161214223259/http://keatco.de:80/))_
+- Kenneth Schnall https://kensch.com _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20180616225903/https://kensch.com/))_
 - Keon Kim http://keon.io
-- Kevin Beaulieu http://www.kevinmbeaulieu.com
-- Kevin Frans http://www.kevinfrans.com
+- Kevin Beaulieu http://www.kevinmbeaulieu.com _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20240824035625/http://www.kevinmbeaulieu.com/))_
+- Kevin Frans http://www.kevinfrans.com _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20250314221549/http://kevinfrans.com/))_
 - Kevin Guh http://kevinguh.me
 - Kevin Ji http://kevinji.com
-- Kevin Path http://kevinpath.net/
+- Kevin Path http://kevinpath.net/ _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20150609065448/http://kevinpath.net:80/))_
 - Kevin Payravi http://www.kevinpayravi.com/
 - Kevin Pei http://kevinpei.com
 - Kevin Yeh http://kyeh.me
-- Kevin Zhang https://blog.kevinzhang.me
-- Kilim Choi http://kilimchoi.com
+- Kevin Zhang https://blog.kevinzhang.me _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20141217003744/http://blog.kevinzhang.me:80/))_
+- Kilim Choi http://kilimchoi.com _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20161116161733/http://kilimchoi.com:80/))_
 - Kirby Kohlmorgen http://kirbyk.me
 - Kirsten Rauffer http://www.kirstenrauffer.com
 - Krish Dholakiya http://itskrish.co
 - Krish Munot http://krishmunot.github.io/
 - Krishn Ramesh http://krishn.me
-- Kristian Sooklal http://kristiansooklal.me
-- Kumar Anirudha http://anirudha.org
+- Kristian Sooklal http://kristiansooklal.me _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20240321202001/https://kristiansooklal.me/))_
+- Kumar Anirudha http://anirudha.org _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20201030052315/https://anirudha.org/))_
 - Kyle Frost http://kylefrost.me
 - Kyle Johnson http://kylejson.com
-- Larry Boateng Asante http://larryasante.xyz
+- Larry Boateng Asante http://larryasante.xyz _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20220109034921/http://larryasante.xyz/))_
 - Laurence Welch http://laurencewelch.com
 - Lawrence Lin Murata http://lawrencemurata.com/
-- Lex Alexander http://coderlex.com
+- Lex Alexander http://coderlex.com _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20160529034633/http://coderlex.com:80/))_
 - Li Xuanji http://xuanji.li
 - Liam Horne http://lihorne.com
 - Liam Rahav http://liamrahav.me
-- Liang Gao http://liang.gao.nyc
+- Liang Gao http://liang.gao.nyc _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20241008113443/https://liang.gao.nyc/))_
 - Lilas Dinh http://www.hatfolk.com
 - Long Tran http://ltran.co
-- Lovekesh Garg http://iamvoid13.github.io
-- Luka Marr http://lukamarr.github.io
+- Lovekesh Garg http://iamvoid13.github.io _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20180427105714/http://iamvoid13.github.io:80/))_
+- Luka Marr http://lukamarr.github.io _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20171111161419/http://lukamarr.github.io:80/))_
 - Mahir Kothary http://mahirk.com
-- Manash Mandal http://mandal.manash.me/
+- Manash Mandal http://mandal.manash.me/ _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20230403153653/https://mandal.manash.me/))_
 - Manoj Nathwani http://manoj.ninja
 - Manoj Pandey http://manojpandey.me
 - Manraj Singh http://manrajsingh.in
 - Marco Bettiolo http://bettiolo.it
-- Maria Chavez http://mariachavez.co
-- Mark Diez http://markediez.me
-- Mark Ormesher https://www.markormesher.co.uk/
-- Markan Patel http://markanpatel.me
-- Marko Jovanovic http://fr1sk.github.io/
-- Martin Petkov http://www.martinpetkov.me/
-- Masoud Harati https://masoudh.ml
-- Matheus C. Candido http://cassiano.me
+- Maria Chavez http://mariachavez.co _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20220109040218/http://mariachavez.co/))_
+- Mark Diez http://markediez.me _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20200108165406/http://markediez.me:80/))_
+- Mark Ormesher https://www.markormesher.co.uk/ _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20250328163336/https://markormesher.co.uk/))_
+- Markan Patel http://markanpatel.me _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20220109040343/http://markanpatel.me/))_
+- Marko Jovanovic http://fr1sk.github.io/ _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20190916135056/http://fr1sk.github.io:80/))_
+- Martin Petkov http://www.martinpetkov.me/ _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20250225023519/https://www.martinpetkov.me/))_
+- Masoud Harati https://masoudh.ml _(link no longer valid as of 30 December 2026)_
+- Matheus C. Candido http://cassiano.me _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20240917070136/http://www.cassiano.me/))_
 - Matisse B. VerDuyn http://matisseverduyn.com/
 - Matt Chan http://themattchan.com/
-- Matt Condon http://matt.cond.in
-- Matthew Allen http://matthewallen.xyz/
+- Matt Condon http://matt.cond.in _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20260810165917/http://matt.cond.in/))_
+- Matthew Allen http://matthewallen.xyz/ _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20201101031548/https://matthewallen.xyz/))_
 - Matthew Bell https://mbell.me/
-- Matthew Bentley https://bentley.link/
-- Matthew Bucci http://matthewbucci.com
+- Matthew Bentley https://bentley.link/ _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20250216222444/https://bentley.link/))_
+- Matthew Bucci http://matthewbucci.com _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20150214020846/http://matthewbucci.com/))_
 - Matthew Kaiser http://mkaiser.io
-- Matthew Kaufer http://kaufer.org
+- Matthew Kaufer https://www.kaufer.org/ _(link updated on 30 December 2026)_
 - Max Maybury http://maxjmay.co.uk
-- Max Shavrick http://mxms.pw
+- Max Shavrick http://mxms.pw _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20211217114545/http://mxms.pw/))_
 - Meet Shah http://meetshah1995.github.io/
 - Megan Ruthven http://maruthven.com/
 - Mehul Prajapati https://mehul-m-prajapati.github.io/
-- Michael Borohovski http://shanewilton.com
-- Michael Gonzales http://mkgo.co/
-- Michael Ho Chum http://michaelchum.com
+- Michael Borohovski http://shanewilton.com _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20250426001229/http://www.shanewilton.com/))_
+- Michael Gonzales http://mkgo.co/ _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20190629064635/http://mkgo.co/))_
+- Michael Ho Chum http://michaelchum.com _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20211025223651/http://www.michaelchum.com/))_
 - Michael Huang http://michaelyh.com
 - Michael Hulet https://hulet.tech
 - Michael Leung https://mileung.com
-- Michael Sung-Ho Park http://devmichaelpark.com/
-- Michael Zhang http://michaelz.xyz
-- Milan Dasgupta http://www.milandasgupta.com
+- Michael Sung-Ho Park http://devmichaelpark.com/ _(link no longer valid as of 30 December 2026)_
+- Michael Zhang http://michaelz.xyz _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20211209190600/http://michaelz.xyz/))_
+- Milan Dasgupta http://www.milandasgupta.com _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20170929181842/http://www.milandasgupta.com/))_
 - Milson Munakami http://milstein.me
-- Ming Luo http://Ming-Luo.com
+- Ming Luo http://Ming-Luo.com _(link no longer valid as of 30 December 2026)_
 - Minh Nguyen http://minh.io
 - Mitchell Gordon http://mitchgordon.me
-- Mohaimin Al Aoun http://mohaiminalaoun.github.io
-- Mohammed Aqeel Gaggutur http://mgaggutur.me
+- Mohaimin Al Aoun http://mohaiminalaoun.github.io _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20161006125453/http://mohaiminalaoun.github.io/))_
+- Mohammed Aqeel Gaggutur http://mgaggutur.me _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20200219221858/http://mgaggutur.me:80/))_
 - Mohd Maqbool Alam http://www.maqbool.net
 - Mohan Pawar http://mohan08p.strikingly.com/
 - Monica Powell http://aboutmonica.com
 - Morgante Pell http://morgante.net
 - Moshe Berman http://mosheberman.com
 - Mubaris NK http://mubaris.com
-- Mykayla Fernandes http://mfcecilia.co
-- Nakul Pathak http://nakulpathak.com
+- Mykayla Fernandes http://mfcecilia.co _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20220109042746/http://mfcecilia.co/))_
+- Nakul Pathak http://nakulpathak.com _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20250303032648/https://nakulpathak.com/))_
 - Naman Maheshwari http://www.namanmaheshwari.com/
 - Namit Juneja http://namitjuneja.com
 - Naomi Pentrel http://naomi.codes/
 - Naresh R http://ghostwriternr.me/
 - Nate Levesque http://thenaterhood.com
 - Nate Owen http://nateo.co
-- Nathaniel Baulch-Jones http://natbj.me
+- Nathaniel Baulch-Jones http://natbj.me _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20230608214347/https://www.natbj.me/))_
 - Natu Myers http://natumyers.com
 - Naveen Shukla http://naveenshukla.github.io
 - Navraj Narula http://navierula.github.io
@@ -464,27 +468,27 @@ If you'd like to see GitHub profiles, [click here](github.md).
 - Nelson Gomez http://ngomez.me
 - Nelson Liu http://nelsonliu.me
 - Nicholas Brown http://kompulsa.com
-- Nick Roberts https://meadowlab.io
+- Nick Roberts https://meadowlab.io _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20220523090602/http://meadowlab.io/))_
 - Nick Zuber https://nickzuber.com
 - Nico Hindering http://nicohinderling.me
 - Nikhita Raghunath https://nikhita.github.io
 - Nimit Kalra http://nimit.io
 - Niraj Pant http://niraj.io
-- Nishanth Shanmugham https://nishanths.github.io
+- Nishanth Shanmugham https://nishanths.github.io _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20260724183256/http://nishanths.github.io/))_
 - Noah Hradek   http://noahhradek.me/
 - Noam Hacker http://noamhacker.com/
-- Noga Raviv http://nogaraviv.com
-- Oindril Dutta http://odutta.com
-- Ore Aleb http://oreoluwa.me/
+- Noga Raviv http://nogaraviv.com _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20250403232646/https://www.nogaraviv.com/))_
+- Oindril Dutta http://odutta.com _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20160722140833/http://odutta.com:80/))_
+- Ore Aleb http://oreoluwa.me/ _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20150524104801/http://oreoluwa.me:80/))_
 - Ou Ye http://ouye.ca
-- Omkar Konaraddi https://konaraddio.github.io
+- Omkar Konaraddi https://konaraddio.github.io _(link no longer valid as of 30 December 2026)_
 - Palash Chatterjee https://pecey.github.io
 - Panashe Mahachi http://pkm.me
 - Pandelis Zembashis http://pandelis.me
 - Parth Mehrotra http://parthmehrotra.com
 - Pat Myron http://patmyron.com
-- Patricio Córdova http://www.cs.toronto.edu/~patricio
-- Patrick Tumbucon http://tumbucon.tech
+- Patricio Córdova http://www.cs.toronto.edu/~patricio _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20161020170405/http://www.cs.toronto.edu/~patricio/))_
+- Patrick Tumbucon http://tumbucon.tech _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20250719210547/http://tumbucon.tech/))_
 - Paul Krishnamurthy http://paulkr.com
 - Paweł Szczurko www.pawel.pw
 - Peter Leng http://peterleng.com/
@@ -493,20 +497,20 @@ If you'd like to see GitHub profiles, [click here](github.md).
 - Pradyuman Vig http://www.pradyumanvig.com
 - Prateek Chanda https://prateekiiest.github.io
 - Pranit Bauva http://www.bauva.com
-- Pramesh Bajracharya http://bajracharya.me
+- Pramesh Bajracharya http://bajracharya.me _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20190905134728/http://bajracharya.me:80/))_
 - Preston Mueller http://prestonmueller.com
 - Qile Wang http://aroundthelines.com/
 - Quim Llimona http://lemonzi.me
-- Raghav Dua http://raghavdua.com
+- Raghav Dua http://raghavdua.com _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20170725124702/http://www.raghavdua.com:80/))_
 - Raghav Sood http://raghavsood.com
-- Rahul Tuteja http://tutejarahul.co
+- Rahul Tuteja http://tutejarahul.co _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20240424131522/http://tutejarahul.co/))_
 - Raja Sekar http://rajasekarm.com
-- Rajan Bhattarai https://www.cdrrazan.me
-- Rajat Mehndiratta http://rajatmehndiratta.me
+- Rajan Bhattarai https://www.cdrrazan.me _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20161105042057/http://cdrrazan.me:80/))_
+- Rajat Mehndiratta http://rajatmehndiratta.me _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20170911212542/http://rajatmehndiratta.me/))_
 - Raphael Rouvinov-Kats http://raphaelrk.com
 - Rashiq Ahmad http://rashiq.me
-- Ravin Sardal http://ravinsardal.me
-- Raviteja Lingineni http://rlingineni.me
+- Ravin Sardal http://ravinsardal.me _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20220109050111/http://ravinsardal.me/))_
+- Raviteja Lingineni http://rlingineni.me _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20240424190317/https://www.rlingineni.me/))_
 - Raymond Chung https://rchung95.github.io
 - Riccardo Mutschlechner http://cs.wisc.edu/~riccardo
 - Richard Chu http://churichard.me/
@@ -517,24 +521,24 @@ If you'd like to see GitHub profiles, [click here](github.md).
 - Ritvik Choudhary http://ritvik1512.xyz
 - Robert Kim https://robertkim.io
 - Robert O'Connor http://robbyoconnor.us/
-- Robert Olsthoorn  http://robertolsthoorn.com
+- Robert Olsthoorn  http://robertolsthoorn.com _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20220310210635/http://robertolsthoorn.com/))_
 - Robert Reinold http://www.robreinold.com
 - Robin van Wijngaarden http://www.robinvanwijngaarden.com/
-- Robin Wakeman http://robinwakeman.ca/
-- Rodrigo Argumedo http://rodrigoargumedo.github.io
-- Roger Zou http://rogergzou.com
+- Robin Wakeman http://robinwakeman.ca/ _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20190915143421/https://robinwakeman.ca/))_
+- Rodrigo Argumedo http://rodrigoargumedo.github.io _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20160205153450/http://rodrigoargumedo.github.io:80/))_
+- Roger Zou http://rogergzou.com _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20240326081119/http://rogergzou.com/))_
 - Rohan Likhite http://rohanlikhite.com
 - Rohan Varma http://rohan-varma.github.io
-- Rohan Yelsangikar http://royels.me
+- Rohan Yelsangikar http://royels.me _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20150514021808/http://royels.me))_
 - Ron Wright http://ronwright.me
-- Ronak Shah http://ronakshah.net
+- Ronak Shah http://ronakshah.net _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20250326143247/https://www.ronakshah.net/))_
 - Rootul Patel http://rootulp.com/
 - Rosy Gupta http://rosygupta.github.io
 - Rudhra Raveendran https://rooday.com/
-- Ruiqi Mao http://www.ruiqimao.com/
-- Rushi Shah http://www.rshah.io/
-- Rushy Panchal https://panchr.me
-- Ryan Choi http://ryanjchoi.com
+- Ruiqi Mao https://ruiqimao.com/ _(link updated on 30 December 2026)_
+- Rushi Shah http://www.rshah.io/ _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20230607201528/http://www.rshah.io/))_
+- Rushy Panchal https://panchr.me _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20171006130329/https://panchr.me/))_
+- Ryan Choi http://ryanjchoi.com _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20180805234534/http://ryanjchoi.com/))_
 - Ryan D'souza http://dsouzarc.github.io
 - Ryan Fitzgerald https://ryanfitzgerald.ca
 - Ryan Lin http://ryanlin.com
@@ -543,17 +547,17 @@ If you'd like to see GitHub profiles, [click here](github.md).
 - Rõhith Varanasi http://rohithvaranasi.com
 - Sagar Garg http://sagargarg.github.io/
 - Sahib Chandnani http://sahib.ch/
-- Sahibjot Saggu http://www.sahibjot.me/
+- Sahibjot Saggu http://www.sahibjot.me/ _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20161029031152/http://www.sahibjot.me/))_
 - Sahil Dua http://sahildua.com
-- Sai Grandhi http://grandhi.me
+- Sai Grandhi http://grandhi.me _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20161002004033/http://grandhi.me/))_
 - Saleh Hamadeh http://shamadeh.com
 - Saleh Kaddoura http://tekee.herokuapp.com/
 - Samay Shamdasani https://shamdasani.org
 - Sameer Khoja http://sameerkhoja.com
 - Sameer Kumar http://www.sameerkumar.website
 - Sanil Chawla http://sanil.co/
-- Sang Han http://sanghan.me
-- Sanjeev S Nair http://www.sanjeevs.net/
+- Sang Han http://sanghan.me _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20170926101218/http://sanghan.me/))_
+- Sanjeev S Nair http://www.sanjeevs.net/ _(link no longer valid as of 30 December 2026)_
 - Sankarshan Vidyadhar Mudkavi http://smudkavi.com/
 - Sanyam Khurana http://www.SanyamKhurana.com
 - Saransh Kataria https://www.wisdomgeek.com
@@ -562,42 +566,42 @@ If you'd like to see GitHub profiles, [click here](github.md).
 - Scott Mangiapane https://scottmangiapane.com
 - Scott Street http://spru.sr/
 - Sean Goodrich http://www.smgoodrich.com/
-- Sean Smith http://seanssmith.me
+- Sean Smith http://seanssmith.me _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20161029145359/http://seanssmith.me:80/))_
 - Sebastian Merz http://smerz.io
 - Seer O'Salomon www.christianvermeulen.net
-- Selynna Sun http://selynnasun.me
-- Seng Zhao Too http://sztoo.github.io
-- Sergio Mattei Díaz https://ftxrc.github.io
-- Sergio Puleri http://spuleri.com/
-- Shaashwat Sharma http://shaashwat.co.nf
+- Selynna Sun http://selynnasun.me _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20220109053912/http://selynnasun.me/))_
+- Seng Zhao Too http://sztoo.github.io _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20220109053936/https://sztoo.github.io/))_
+- Sergio Mattei Díaz https://ftxrc.github.io _(link no longer valid as of 30 December 2026)_
+- Sergio Puleri http://spuleri.com/ _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20230402114531/http://www.spuleri.com/))_
+- Shaashwat Sharma http://shaashwat.co.nf _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20240723064904/http://shaashwat.co.nf/))_
 - Shaban Samani http://shabansamani.github.io
 - Shafqat Dulal http://sdulal.github.io
 - Shail Shetye http://www.shailshetye.com/
-- Shakti Goap http://shaktigoap.in
+- Shakti Goap http://shaktigoap.in _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20220315074642/https://shaktigoap.in/))_
 - Shameel Abdullah http://meeoh.github.io/
-- Shane DeWael http://shanedewael.com/
-- Sharon Lin http://sharonlin.me
+- Shane DeWael http://shanedewael.com/ _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20180818014112/http://shanedewael.com:80/))_
+- Sharon Lin http://sharonlin.me _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20241009121918/http://www.sharonlin.me/))_
 - Shashank Saxena http://shashanksaxena.me/
 - Shashank Shekhar http://shashankshekhar.me/
 - Sheikh Araf http://sheikharaf.me/
 - Shibasis Patel http://shibasisp.github.io/
-- Shikib Mehri http://shikib.ca/
-- Shivam Sharma http://shivams334.github.io/
-- Shin Wang http://www.shinwang.us
+- Shikib Mehri http://shikib.ca/ _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20161009003216/http://shikib.ca/))_
+- Shivam Sharma http://shivams334.github.io/ _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20220109054900/https://shivams334.github.io/))_
+- Shin Wang http://www.shinwang.us _(link no longer valid as of 30 December 2026)_
 - Shruti Appiah http://shrutiappiah.github.io/
 - Shubham Sawant http://moghya.me
 - Shy Ruparel http://ruparel.co
 - Simeon Videnov http://simeon.io
 - Simon Tang http://stang.xyz
-- Sophie Wang http://individual.utoronto.ca/channelSW/
+- Sophie Wang http://individual.utoronto.ca/channelSW/ _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20220109055203/http://individual.utoronto.ca/channelSW/))_
 - Sonny Lazuardi http://sonnylab.com
-- Sourabh Shetty http://sourabh.io
-- Sourav Biswas https://sravb.github.io/
-- Sreetam Das http://sreetamdas.github.io
+- Sourabh Shetty http://sourabh.io _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20251007172833/https://sourabh.io/))_
+- Sourav Biswas https://sravb.github.io/ _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20220119003549/https://sravb.github.io/))_
+- Sreetam Das http://sreetamdas.github.io _(link no longer valid as of 30 December 2026)_
 - Sricharan Chiruvolu http://sricharan.xyz
 - Srijay Kasturi http://techfilmer.com
 - Srikar Gudipati http://srikarg.github.io/
-- Srinivaas Sekaran https://ssrinivaas.github.io/
+- Srinivaas Sekaran https://ssrinivaas.github.io/ _(link no longer valid as of 30 December 2026)_
 - Sriranganathan Ravi http://sriranganathan.me
 - Stanley Lim http://stanleylim.me/
 - Stephan Boyer http://www.stephanboyer.com
@@ -612,7 +616,7 @@ If you'd like to see GitHub profiles, [click here](github.md).
 - Sukhmeet Singh https://sukhmeet032795.github.io/
 - Sumanth Reddy Pandugula http://summyfeb12.me/
 - Suril Shah http://www.eng.uwaterloo.ca/~sn3shah/
-- Sushrut Shringarputale https://sushshring.me
+- Sushrut Shringarputale https://sushshring.me _(link no longer valid as of 30 December 2026)_
 - Suyash Lakhotia http://suyashlakhotia.com
 - Suzen Fylke http://suzenfylke.com/
 - Swati Garg http://swati4star.github.io
@@ -625,56 +629,56 @@ If you'd like to see GitHub profiles, [click here](github.md).
 - Thomas Lam http://thomaslam.github.io
 - Timotius Sitorus http://timsitorus.com
 - TJ Horner http://horner.tj/hello
-- Tom Koker http://tomkoker.com
+- Tom Koker http://tomkoker.com _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20240425100007/http://tomkoker.com/))_
 - Tristan Wiley http://tristanwiley.com/
-- Tu Tran http://www.tuvtran.com
-- Tushar Chopra http://chopratushar.com
+- Tu Tran http://www.tuvtran.com _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20240625202952/http://tuvtran.com/))_
+- Tushar Chopra http://chopratushar.com _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20191209190459/http://chopratushar.com/))_
 - Ty-Lucas Kelley http://tylucaskelley.com
 - Tyler Adams http://dare.io
 - Tyler Peterson http://tylermarkpeterson.com
-- Ulises Giacoman http://udiscover.me
-- Usmann Khan http://usmann.me
-- Vaibhav Maheshwari http://www.vaibhavgeek.me/
+- Ulises Giacoman http://udiscover.me _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20240930105246/http://www.udiscover.me/))_
+- Usmann Khan http://usmann.me _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20220109061641/http://usmann.me/))_
+- Vaibhav Maheshwari http://www.vaibhavgeek.me/ _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20220109061718/http://www.vaibhavgeek.me/))_
 - Vaidas Mykolaitis http://www.codepreneur.io/
 - Vansh Gandhi http://vanshgandhi.com
-- Vardhman Mehta http://mehtav.xyz
-- Varun Kumar https://heysadboy.github.io/
-- Varun Rajendra Rajamane http://rajamane.io
+- Vardhman Mehta http://mehtav.xyz _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20220109062013/http://mehtav.xyz/))_
+- Varun Kumar https://heysadboy.github.io/ _(link no longer valid as of 30 December 2026)_
+- Varun Rajendra Rajamane http://rajamane.io _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20150926073628/http://rajamane.io:80/))_
 - Varun Shenoy http://varunshenoy.github.io/
-- Vedant Rathore http://vedantrathore.github.io/
+- Vedant Rathore http://vedantrathore.github.io/ _(link no longer valid as of 30 December 2026)_
 - Venkatraman Srikanth http://venkatraman.me
-- Vetri Selvi Vairamuthu http://vetriselvi.com
-- Victor Danger Lourng http://victorlourng.com
+- Vetri Selvi Vairamuthu http://vetriselvi.com _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20211224212051/http://vetriselvi.com/))_
+- Victor Danger Lourng http://victorlourng.com _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20220110235601/http://www.victorlourng.com/))_
 - Victor Zhou http://victorzhou.com
 - Vignesh M http://vigneshm.com/
 - Vikas Parashar http://vikasparashar.in/
 - Vikram Tiwari https://vikramtiwari.com
 - Vinay Hiremath https://vinayh.com
-- Vinayak Mehta http://vortex-ape.github.io
-- Vincent Yang https://vincentyang.me
+- Vinayak Mehta http://vortex-ape.github.io _(link no longer valid as of 30 December 2026)_
+- Vincent Yang https://vincentyang.me _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20200814114431/http://vincentyang.me/))_
 - Vipin Sharma  http://vipinsharma.me
 - Vishnu Ks http://vishnuks.com
 - Vishnu Narang http://vishnun.github.io
 - Vishnu Ravi http://vishnu.io/
 - Vivek Vaidya https://vivekvaidya.me/
-- Wasim Thabraze http://thabraze.me
+- Wasim Thabraze http://thabraze.me _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20260725233836/http://www.thabraze.me/))_
 - Will Field-Thompson http://willft.io
-- William Cockburn http://syrexide.com
+- William Cockburn http://syrexide.com _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20150607114058/http://syrexide.com:80/))_
 - William Huang http://www.hellowilliam.com
 - William Liu http://williamliu.me
-- William Woodruff http://woodruffw.us
+- William Woodruff http://woodruffw.us _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20241126002658/https://woodruffw.us/))_
 - Wilson Ding http://wilsonding.com
 - Winson Luk http://www.winsonluk.com
 - Xiao He  http://xiaojunhe.com
 - Yask Srivastava http://iyask.me
 - Yasha Mostofi http://www.yashamostofi.com/
-- Yasmeen Roumie http://roumie.me
-- Yatin Gupta http://www.yatingupta.me/
+- Yasmeen Roumie http://roumie.me _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20180208084706/http://www.roumie.me:80/))_
+- Yatin Gupta http://www.yatingupta.me/ _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20170502014314/http://www.yatingupta.me:80/))_
 - Yefim Vedernikoff http://yef.im
 - Yusif Alizada http://yusifalizada.com
 - Zach Fogg http://zfo.gg/
-- Zach Jaffee http://zjaffee.com
+- Zach Jaffee http://zjaffee.com _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20200130035411/http://zjaffee.com:80/))_
 - Zachary Espiritu http://zacharyespiritu.com
-- Zakaria Ridouh https://zakariaridouh.github.io
+- Zakaria Ridouh https://zakariaridouh.github.io _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20161118115806/https://zakariaridouh.github.io/))_
 - Zakariyya Mughal http://enetdown.org/
 - Zeeshan Mughal http://www.zeeshanmughal.com

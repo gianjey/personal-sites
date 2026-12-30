@@ -20,4 +20,8 @@ Gli altri file servono a chi contribuisce al progetto upstream:
 - `hooks/pre-commit`: uno script Python che rifiuta il commit quando le voci di `README.md` o di `github.md` non sono in ordine.
 - `deploy_hooks.sh`: collega gli script di `hooks/` dentro `.git/hooks`.
 
+### Verifica dei link
+
+Tutti i link nei file Markdown di questo repository sono stati provati automaticamente il 30 dicembre 2026: 1560 indirizzi distinti, di cui 1196 hanno risposto correttamente, 318 non rispondevano più (pagina non trovata o dominio che non esiste più, provati due volte) e 46 non sono verificabili in automatico (il sito rifiuta le richieste automatiche, chiede un accesso o non ha risposto). Per 4 dei link che non rispondevano è stato trovato il nuovo indirizzo della stessa risorsa, verificato e messo al posto del vecchio, con la nota «link updated on 30 December 2026». Gli altri 314 sono segnalati nel testo, subito dopo il link, come non più validi, con la data e, dove esiste, un link alla copia conservata da Internet Archive (269 su 314). Non è stato tolto nulla e gli altri link sono rimasti come erano.
+
 Il README originale, in inglese, è in [README.md](README.md) subito dopo questa sezione; qui non è tradotto.

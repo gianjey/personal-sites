@@ -1,3 +1,5 @@
+> **Link check, 30 December 2026:** 920 links tested in this file: 819 valid, 0 moved and replaced with the new address, 100 no longer valid (both kinds are marked in the text; the dead ones with an archived copy where one exists), 1 not verifiable automatically.
+
 Hackathon Hackers' GitHub profiles
 ====================================
 
@@ -10,10 +12,10 @@ Hackathon Hackers' GitHub profiles
 - Aaron Landy https://github.com/aaln
 - Aashni Shah https://github.com/aashnisshah
 - Aasiruddin Walajahi https://github.com/Aasir
-- Aayush Ranaut https://github.com/aayushranaut
+- Aayush Ranaut https://github.com/aayushranaut _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20160404004038/https://github.com/aayushranaut))_
 - Abdullah Hashmi https://github.com/rtahir
 - Abhi Agarwal https://github.com/abhiagarwal
-- Abhinav Raghunathan https://github.com/abhir1212
+- Abhinav Raghunathan https://github.com/abhir1212 _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20160404004121/https://github.com/abhir1212))_
 - Abhishek Mukherjee https://github.com/Abhimint
 - Abhishek Sharma https://github.com/littlewonder
 - Abinav Seelan https://github.com/abinavseelan
@@ -35,7 +37,7 @@ Hackathon Hackers' GitHub profiles
 - Ajay L Kutnikar https://github.com/alkutnikar
 - Ajit Pawar https://github.com/ajitpawar
 - Ajmal Khan https://github.com/ajrator
-- Akash Patel https://github.com/StartParadox
+- Akash Patel https://github.com/StartParadox _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20160404004537/https://github.com/StartParadox))_
 - Akhilesh Yarabarla https://github.com/yarabarla
 - Akshay Bakshi https://github.com/agentakki
 - Akshay Dixit https://github.com/akshaydixi
@@ -54,10 +56,10 @@ Hackathon Hackers' GitHub profiles
 - Alex Koshy https://github.com/ajkoshy7
 - Alex LaFroscia https://github.com/alexlafroscia
 - Alex Vallorosi https://github.com/ca
-- Alex Wang https://github.com/alw231
+- Alex Wang https://github.com/alw231 _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20160404004950/https://github.com/alw231))_
 - Alex Yeh https://github.com/alexlyeh
 - Alexander Maru https://github.com/assefamaru
-- Alexander Mistakidis https://github.com/aamistak
+- Alexander Mistakidis https://github.com/aamistak _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20230207061258/https://github.com/aamistak))_
 - Alexander Scott Zielenski https://github.com/alexzielenski
 - Alfred Ly https://github.com/lyalfred
 - Ali Afridi https://github.com/afridi2
@@ -72,7 +74,7 @@ Hackathon Hackers' GitHub profiles
 - Anantha Natarajan S https://github.com/sananth12
 - Ananya Cleetus https://github.com/ananyacleetus
 - Anat Gilboa https://github.com/anatg
-- Andras Varga https://github.com/andrassv
+- Andras Varga https://github.com/andrassv _(link no longer valid as of 30 December 2026)_
 - Andreas Dittes https://github.com/dittes
 - Andreas Limberopoulos https://github.com/limbera
 - Andrew Dai https://github.com/BunsenMcDubbs
@@ -81,11 +83,11 @@ Hackathon Hackers' GitHub profiles
 - Andrew Jaeger https://github.com/mrjaeger
 - Andrew Li https://github.com/southrop
 - Andrew Schreiber https://github.com/andrewschreiber
-- Andrew Tam https://github.com/ahndrewtam
+- Andrew Tam https://github.com/ahndrewtam _(link no longer valid as of 30 December 2026)_
 - Andrew Wong https://github.com/andrewwong97
 - Andrew Yang https://github.com/andrewyang96
-- Andy Fang https://github.com/AndyF
-- Andy Kamath https://github.com/andykamath
+- Andy Fang https://github.com/AndyF _(link no longer valid as of 30 December 2026)_
+- Andy Kamath https://github.com/andykamath _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20170104080847/https://github.com/andykamath))_
 - Aneesh Ashutosh https://github.com/aneeshashutosh
 - Angel Say https://github.com/sayangel
 - Angela Bair https://github.com/angelabair
@@ -97,9 +99,9 @@ Hackathon Hackers' GitHub profiles
 - Ankit Etc https://github.com/kodeman14
 - Ankit Ranjan https://github.com/ankitr
 - Ankur Jain https://github.com/ankur
-- Annie Gonzales https://github.com/Andrea-3000
+- Annie Gonzales https://github.com/Andrea-3000 _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20211208205438/https://github.com/andrea-3000))_
 - Anthony Castrio https://github.com/AntCas
-- Anthony Lobko https://github.com/Amelius15
+- Anthony Lobko https://github.com/Amelius15 _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20160404005741/https://github.com/Amelius15))_
 - Anthony Zhang https://github.com/Uberi
 - Anton Gilgur https://github.com/agilgur5
 - Anton Relin https://github.com/relisher
@@ -115,19 +117,19 @@ Hackathon Hackers' GitHub profiles
 - Arjun Gopisetty https://github.com/arjungopisetty
 - Arjun Sarode https://github.com/asarode
 - Arnaud Schenk https://github.com/arnsch
-- Arnold Wey https://github.com/PandaStrawberry
+- Arnold Wey https://github.com/PandaStrawberry _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20160404010120/https://github.com/PandaStrawberry))_
 - Arush Shankar https://github.com/arushs
 - Arya Boudaie https://github.com/Misingnoglic
 - Asaph Yuan https://github.com/asaphy
 - Asheer Tanveer https://github.com/Asheer
 - Ashish Kedia https://github.com/ashish1294
 - Ashok Koduru https://github.com/ashokkoduru
-- Ashpan Raskar https://github.com/Ashpanr
+- Ashpan Raskar https://github.com/Ashpanr _(link no longer valid as of 30 December 2026)_
 - Ashutosh Kumar https://github.com/ashutoshpw
 - Ashwin Kachhara https://github.com/ashwinkachhara
-- Aury Bwashi https://github.com/aurybwa
+- Aury Bwashi https://github.com/aurybwa _(link no longer valid as of 30 December 2026)_
 - Austin Feight https://github.com/Feighter09
-- Austin L. Chang https://github.com/austinlchang
+- Austin L. Chang https://github.com/austinlchang _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20160404010312/https://github.com/austinlchang))_
 - Avijeet Gupta https://github.com/avijeet95
 - Avijeet Sachdev https://github.com/avijeets
 - Ayush Singh https://github.com/ayush1997
@@ -142,17 +144,17 @@ Hackathon Hackers' GitHub profiles
 - Ben Williams https://github.com/719Ben
 - Benjamin Yin https://github.com/precociouslydigital
 - Bernice Go http://github.com/bernicewygo
-- Berwin Xie https://github.com/berwin7996
+- Berwin Xie https://github.com/berwin7996 _(link no longer valid as of 30 December 2026)_
 - Bilawal Hameed https://github.com/bih
 - Bo Pace https://github.com/bopace
 - Bob Timm https://github.com/bajabob
-- Bogdan Mazoure https://github.com/ArtificialBreeze
+- Bogdan Mazoure https://github.com/ArtificialBreeze _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20160404010627/https://github.com/ArtificialBreeze))_
 - Brandon Amos https://github.com/bamos
 - Brandon Berookhim https://github.com/brandonio
 - Brandon Davis https://github.com/suBDavis
 - Brandon Max https://github.com/bmax
 - Brandon Truong https://github.com/btroo
-- Brandon White https://github.com/bwwinthehouse
+- Brandon White https://github.com/bwwinthehouse _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20160404010750/https://github.com/bwwinthehouse))_
 - Braun Shedd https://github.com/braunshedd
 - Brendan Rowan https://github.com/rowanbrendan
 - Brent Bovenzi https://github.com/Bbovenzi
@@ -175,7 +177,7 @@ Hackathon Hackers' GitHub profiles
 - Cary Anderson https://github.com/CaryAndo
 - Cassidy Williams https://github.com/cassidoo
 - Chaitanya Bapat https://github.com/ChaiBapchya
-- Chaitanya Joshi https://github.com/ckjoshi9
+- Chaitanya Joshi https://github.com/ckjoshi9 _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20160404011243/https://github.com/ckjoshi9))_
 - Chandler Creech https://github.com/chanman
 - Chandramowli J https://github.com/chamow97
 - Chaoyi Zha https://github.com/cydrobolt
@@ -187,7 +189,7 @@ Hackathon Hackers' GitHub profiles
 - Chetanya Kandhari https://github.com/availchet/
 - Chinmaya Kr. Patanaik https://github.com/pattu777
 - Chirag Chauhan https://github.com/crc442
-- Chris Bolton https://github.com/cbolton97
+- Chris Bolton https://github.com/cbolton97 _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20190717071240/https://github.com/cbolton97))_
 - Chris Lai https://github.com/chrislai
 - Chris Lee https://github.com/chrispmlee
 - Christian Barcenas https://github.com/cbarcenas
@@ -202,7 +204,7 @@ Hackathon Hackers' GitHub profiles
 - Collin Hartigan https://github.com/cissovereign
 - Colton Anglin https://github.com/colton
 - Conrad Kramer https://github.com/conradev
-- Courtney Gray Tambling https://github.com/tamblc
+- Courtney Gray Tambling https://github.com/tamblc _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20160404011742/https://github.com/tamblc))_
 - Cristian Valentini https://github.com/crivato
 - Cristopher Bello https://github.com/cris1133
 - Cyrus Roshan https://github.com/CyrusRoshan
@@ -234,20 +236,20 @@ Hackathon Hackers' GitHub profiles
 - David Kong https://github.com/kiastu
 - David Melvin https://github.com/davidmelvin
 - David Meza https://github.com/david-meza
-- David Song https://github.com/dstratossong
+- David Song https://github.com/dstratossong _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20160404012505/https://github.com/dstratossong))_
 - David Zhao https://github.com/dzhxo
 - Dean Cooney https://github.com/deancooney
 - Deepak Parpyani https://github.com/dparpyani
 - Derek Argueta https://github.com/derekargueta
 - Derek Hua http://github.com/derekhua
-- Derrick Duncan https://github.com/coderrick
+- Derrick Duncan https://github.com/coderrick _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20220720054538/https://github.com/coderrick))_
 - Devin Finkel https://github.com/matissesProjects
 - Devin Mancuso https://github.com/devinmancuso
 - Devin Soni https://github.com/100
 - Devon Ngo https://github.com/devonngo
 - Dhiraj Bodicherla https://github.com/dhirajbodicherla
 - Dhruv Arora https://github.com/dhruvarora
-- Dhruv Ramani https://dhruvramani.github.io/
+- Dhruv Ramani https://dhruvramani.github.io/ _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20260509231512/https://dhruvramani.github.io/))_
 - Diana Zink https://github.com/deftworker
 - Dilpreet Chana https://github.com/DSchana
 - Dima Konev https://github.com/silverezhik
@@ -258,38 +260,38 @@ Hackathon Hackers' GitHub profiles
 - Dwijesh Bhageerutty https://github.com/dbhage
 - Dylan McIntyre https://github.com/dylanmcintyre
 - Eduardo Zapata https://github.com/eduardoZapata
-- Edward McEnrue https://github.com/emcenrue
+- Edward McEnrue https://github.com/emcenrue _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20160404013026/https://github.com/emcenrue))_
 - Edward Schembor https://github.com/edschembor
 - Edwin Zhang https://github.com/ehzhang
 - Eli White https://github.com/TheSavior
 - Elisha Lai https://github.com/elailai94
 - Elliot Anderson https://github.com/teendev
-- Elvin Yung https://github.com/elvinyung
+- Elvin Yung https://github.com/elvinyung _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20160404013139/https://github.com/elvinyung))_
 - Emilio Flores https://github.com/EmilioFlores
 - Emily Tran https://github.com/emilytran
-- Eric Bachmeier https://github.com/ericbachmeier5
+- Eric Bachmeier https://github.com/ericbachmeier5 _(link no longer valid as of 30 December 2026)_
 - Eric Kamen https://github.com/wchill
 - Eric Lee https://github.com/theCreedo
 - Eric Song https://github.com/ericsong
 - Eric Zinnikas https://github.com/ericzinnikas
 - Erica Douglass https://github.com/ericabiz
 - Ethan Arnold https://github.com/masonsbro
-- Ethan Richardson http://github.com/ethanx94
+- Ethan Richardson http://github.com/ethanx94 _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20210831025910/https://github.com/ethanx94))_
 - Eugene Cheung https://github.com/arkon
 - Ezekiel Kigbo https://github.com/theatlasroom
 - Fahad Ahmad https://github.com/fzxt
 - Faiq Raza https://github.com/faiq
 - Faisal Aldilaijan https://github.com/aldilaff
-- Faiz Ahmad https://github.com/Faiz7412
+- Faiz Ahmad https://github.com/Faiz7412 _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20160404013438/https://github.com/Faiz7412))_
 - Faiz Ahmed Khan https://github.com/dridon
 - Fan Zhang https://github.com/fanwashere
-- Farid El Nasire https://github.com/faridstark
-- Farrukh Jadoon https://github.com/fkjadoon94
+- Farid El Nasire https://github.com/faridstark _(link no longer valid as of 30 December 2026)_
+- Farrukh Jadoon https://github.com/fkjadoon94 _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20220317075409/https://github.com/fkjadoon94))_
 - Feifan Zhou https://github.com/feifanzhou
 - Fernando Trujano https://github.com/fertogo
 - Fisher Adelakin https://github.com/fadelakin
 - Fletcher Richman https://github.com/fletchrichman
-- Fox Wilson https://github.com/fwilson42
+- Fox Wilson https://github.com/fwilson42 _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20160404013647/https://github.com/fwilson42))_
 - Francesco Gramano https://github.com/g2graman
 - Frank Cash https://github.com/frankcash
 - Freddie Vargus http://github.com/FreddieV4
@@ -298,11 +300,11 @@ Hackathon Hackers' GitHub profiles
 - Gagik Movsisyan https://github.com/gagikm
 - Ganesh Swamypillai https://github.com/gansai/
 - Gangeshwar Krishnamurthy https://github.com/gangeshwark/
-- Garrison https://github.com/smoothtrane
+- Garrison https://github.com/smoothtrane _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20160404221312/https://github.com/smoothtrane))_
 - Gary-Yau Chan https://github.com/chany2
 - Gaurav Ragtah https://github.com/gragtah
 - Gautam Mittal https://github.com/gmittal
-- Gene Lewis https://github.com/glewis17
+- Gene Lewis https://github.com/glewis17 _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20160404221411/https://github.com/glewis17))_
 - George Lee https://github.com/georgelee96
 - George Sivulka https://github.com/sivulka
 - Georgi D. Georgiev https://github.com/gessha
@@ -327,22 +329,22 @@ Hackathon Hackers' GitHub profiles
 - Harsh Vardhan https://github.com/royalharsh
 - Harshank Vengurlekar https://github.com/Harshank
 - Harshay Shah https://github.com/harshays
-- Harshit Budhraja https://github.com/harshitbudhraja
+- Harshit Budhraja https://github.com/harshitbudhraja _(link no longer valid as of 30 December 2026)_
 - Harvey Chan https://github.com/ch4
 - Heather Huynh https://github.com/amphy
 - Henry Millison https://github.com/hmillison
 - Herin Kim https://github.com/herinkc
-- Hilal Habashi https://github.com/hilalh
+- Hilal Habashi https://github.com/hilalh _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20221101062631/https://github.com/hilalh))_
 - Hima Tammineedi https://github.com/himat
 - Hiten Sharma https://github.com/htadg
-- Hugh Rawlinson http://hraw.me
+- Hugh Rawlinson http://hraw.me _(link no longer valid as of 30 December 2026)_
 - Humdaan Mustafa https://github.com/humishum
 - Hunter Larco https://github.com/hunterlarco
 - Hussain Abbas https://github.com/superhussain
-- Ian Carroll https://github.com/iangcarroll or https://git.certly.io/ian
+- Ian Carroll https://github.com/iangcarroll or https://git.certly.io/ian _(link no longer valid as of 30 December 2026)_
 - Ian Jennings https://github.com/ianjennings
 - Ian Macalinao https://github.com/simplyianm
-- Ian McNanie https://github.com/imcnanie
+- Ian McNanie https://github.com/imcnanie _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20251003162524/https://github.com/imcnanie))_
 - Ian Webster https://github.com/typpo
 - Ibrahim Ahmed https://github.com/hazrmard
 - Ibrahim Ansari https://github.com/Ibrahimansari
@@ -352,9 +354,9 @@ Hackathon Hackers' GitHub profiles
 - IHorng Ren Huang https://github.com/horngep
 - Ilan Filondz https://github.com/ifilonenko
 - Isaiah Mann https://github.com/imann24/
-- Ismael Rodriguez https://github.com/ismaro3
+- Ismael Rodriguez https://github.com/ismaro3 _(link no longer valid as of 30 December 2026)_
 - Issam Bourai https://github.com/Starkiller99
-- Ivan Uvarov https://github.com/uvarovis
+- Ivan Uvarov https://github.com/uvarovis _(link no longer valid as of 30 December 2026)_
 - Jack Cook https://github.com/jackcook
 - Jack Fischer https://github.com/jackfischer
 - Jack Korbin https://github.com/jackkorbin
@@ -384,12 +386,12 @@ Hackathon Hackers' GitHub profiles
 - Jaskamal Kainth https://github.com/Jaskamalkainth
 - Jason Liu https://github.com/jxnl
 - Jason Marmon https://github.com/jtmarmon
-- Jason Park https://github.com/parkjs814
-- Jason Stillerman https://github.com/jstillerman
+- Jason Park https://github.com/parkjs814 _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20190716084839/https://github.com/parkjs814))_
+- Jason Stillerman https://github.com/jstillerman _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20160404223234/https://github.com/jstillerman))_
 - Jatin Pandey https://github.com/jatinpandey
 - Javier Taylor https://github.com/javiertaylor
 - Jawad Nasser https://github.com/jawadmn
-- Jax Reiff https://github.com/jaxuru
+- Jax Reiff https://github.com/jaxuru _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20160404223316/https://github.com/jaxuru))_
 - Jaxon Stevens https://github.com/LemonaInc
 - Jay Kamat https://github.com/jgkamat
 - Jay Mo https://github.com/jayhxmo
@@ -398,15 +400,15 @@ Hackathon Hackers' GitHub profiles
 - Jeffrey Lin https://github.com/linjeffrey
 - Jennifer Apacible https://github.com/japacible
 - Jennifer Tran https://github.com/jennifertran
-- Jeremy Meyer https://github.com/jjman505
+- Jeremy Meyer https://github.com/jjman505 _(link no longer valid as of 30 December 2026)_
 - Jerica Huang https://github.com/jericahuang
 - Jeroen Goossens https://github.com/penguinologist
 - Jerrick Davis https://github.com/clevrpwn
 - Jerry Reptak https://github.com/JetFault
 - Jess DeJong https://github.com/jessdejong
 - Jesse Chand https://github.com/jchand
-- Jesse Collins https://github.com/Jtcollins90
-- Jesse https://github.com/jtcollins90
+- Jesse Collins https://github.com/Jtcollins90 _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20160404223710/https://github.com/jtcollins90))_
+- Jesse https://github.com/jtcollins90 _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20160404223710/https://github.com/jtcollins90))_
 - Jesse Hu https://github.com/Huyouare
 - Jessica Chang https://github.com/jessmchang
 - Jessica Ouyang https://github.com/ouyangatang
@@ -414,11 +416,11 @@ Hackathon Hackers' GitHub profiles
 - Jia Wei https://github.com/jiaw22
 - Jian Wei Chuah https://github.com/jianweichuah
 - Jing Xiao https://github.com/notajingoist
-- Joe Doyle https://github.com/Ginto8
+- Joe Doyle https://github.com/Ginto8 _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20160404223856/https://github.com/Ginto8))_
 - Joe Duncko https://github.com/dotContent
 - Joe Ferrucci https://github.com/joeferrucci
 - Joe Loser https://github.com/JoeLoser
-- Joey Tawadrous https://github.com/JoeyTawadrous
+- Joey Tawadrous https://github.com/JoeyTawadrous _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20251124171048/https://github.com/JoeyTawadrous))_
 - John Li https://github.com/Johnli611
 - John Yeung https://github.com/johnyeung
 - Jon Khaykin https://github.com/jkhaykin
@@ -434,7 +436,7 @@ Hackathon Hackers' GitHub profiles
 - Jorge Armando Valdez https://github.com/jorgeavaldez
 - Joseph Khawly https://github.com/josephkhawly
 - Joseph Pecoraro https://github.com/jpecoraro342
-- Josh Curl https://github.com/joshuacurl
+- Josh Curl https://github.com/joshuacurl _(link no longer valid as of 30 December 2026)_
 - Josh Matthews https://github.com/jmatth
 - Josh Vega https://github.com/jsvcycling
 - Joshua Drubin https://github.com/jdrub
@@ -448,7 +450,7 @@ Hackathon Hackers' GitHub profiles
 - Justin Cano https://github.com/bumrush
 - Justin Chan https://github.com/justinthec
 - Justin Krup https://github.com/mazlix
-- Justin Kuang https://github.com/kuangjustin
+- Justin Kuang https://github.com/kuangjustin _(link no longer valid as of 30 December 2026)_
 - Justin Paulin https://github.com/interwho
 - Justin Yang https://github.com/justinyangusa
 - Justine De Caires https://github.com/jdecked
@@ -460,7 +462,7 @@ Hackathon Hackers' GitHub profiles
 - Karthikeyan NG https://github.com/intrepidkarthi
 - Kaushal Parikh https://github.com/kaushal
 - Kaustav Haldar https://github.com/kaustavha
-- Keaton Okkonen https://github.com/LovelyHorse
+- Keaton Okkonen https://github.com/LovelyHorse _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20160405000148/https://github.com/LovelyHorse))_
 - Keith Ryu https://github.com/kibaekr
 - Kendrick Ledet https://github.com/kennyledet
 - Kenneth Schnall https://github.com/kas
@@ -499,7 +501,7 @@ Hackathon Hackers' GitHub profiles
 - Laurence Welch https://github.com/Lwelch45
 - Lawrence Lin Murata https://github.com/lawrencelm
 - Leo Rudberg https://github.com/LOZORD
-- Lex Alexander https://github.com/lexalexander10
+- Lex Alexander https://github.com/lexalexander10 _(link no longer valid as of 30 December 2026)_
 - Li Xuanji https://github.com/zodiac
 - Liam Horne https://github.com/snario
 - Liam Rahav https://github.com/LiamRahav
@@ -507,7 +509,7 @@ Hackathon Hackers' GitHub profiles
 - Liang Gao https://github.com/ricek
 - Liban Mohamed https://github.com/Libanthedev
 - Lovekesh Garg https://github.com/iamvoid13
-- Lucas Mullens https://github.com/lucasmullens
+- Lucas Mullens https://github.com/lucasmullens _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20160405001154/https://github.com/lucasmullens))_
 - Lucy Guo https://github.com/loopyz
 - Luka Marčec https://github.com/LukaMarr
 - Luke Cycon https://github.com/lcycon
@@ -517,24 +519,24 @@ Hackathon Hackers' GitHub profiles
 - Madhav Datt https://github.com/madhav-datt
 - Mahesh Murag https://github.com/mash99
 - Mahir Kothary https://github.com/mahirk
-- Manash Mandal https://github.com/manashmndl
+- Manash Mandal https://github.com/manashmndl _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20160405001418/https://github.com/manashmndl))_
 - Manraj Singh https://github.com/ManrajGrover
 - Manoj Pandey https://github.com/manojpandey
 - Marco Bettiolo https://github.com/bettiolo
-- Marius Sebastian Trif https://github.com/coolsebz
+- Marius Sebastian Trif https://github.com/coolsebz _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20160405001446/https://github.com/coolsebz))_
 - Mark Ormesher https://github.com/markormesher
 - Markan Patel https://github.com/cooltoast
 - Marouane Nafaa https://github.com/mnafaa
 - Martin Petkov https://github.com/MartinPetkov
 - María Teresa Chávez https://github.com/materechm
 - Masoud Harati https://github.com/MasoudH
-- Matan Uchen https://github.com/matan157
+- Matan Uchen https://github.com/matan157 _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20160405001623/https://github.com/matan157))_
 - Matheus C. Candido https://github.com/mcassiano
 - Matisse B. VerDuyn https://github.com/matisseverduyn
 - Matt Chan https://github.com/themattchan
 - Matt Condon https://github.com/Shrugs
-- Matthew Allen http://matthewallen.xyz/
-- Matthew Bell https://github.com/logicnotlogical
+- Matthew Allen http://matthewallen.xyz/ _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20201101031548/https://matthewallen.xyz/))_
+- Matthew Bell https://github.com/logicnotlogical _(link no longer valid as of 30 December 2026)_
 - Matthew Bentley https://github.com/matthewbentley
 - Matthew Herbst https://github.com/matthewherbst
 - Matthew Kaiser https://github.com/KaiserCoaster
@@ -544,18 +546,18 @@ Hackathon Hackers' GitHub profiles
 - Max Kolysh https://github.com/maxko87
 - Max Maybury https://github.com/maxjmay
 - Max Rais https://github.com/letsgitit
-- Max Shavrick https://github.com/Maximus-
+- Max Shavrick https://github.com/Maximus- _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20230513232425/https://github.com/Maximus-))_
 - Max Wofford https://github.com/MaxWofford
 - Mayank Mahajan https://github.com/mayankmahajan24
 - Meet Shah https://github.com/meetshah1995
 - Megan Chen https://github.com/gauss1181
 - Megan Ruthven https://github.com/maruthven
-- Mehak Vohra https://github.com/watthemehak
+- Mehak Vohra https://github.com/watthemehak _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20160405002127/https://github.com/watthemehak))_
 - Mehul Prajapati https://github.com/mehul-m-prajapati 
 - Melanie Hsu https://github.com/bluemelodia
-- Micah Weitzman https://github.com/mikachoow21
+- Micah Weitzman https://github.com/mikachoow21 _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20220308102356/https://github.com/mikachoow21))_
 - Michael Cai https://github.com/caimichael
-- Michael Gubbels https://github.com/mokogobo
+- Michael Gubbels https://github.com/mokogobo _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20160405002222/https://github.com/mokogobo))_
 - Michael Ho Chum https://github.com/michaelchum
 - Michael Huang https://github.com/myh1000
 - Michael Hulet https://github.com/raysarebest
@@ -563,10 +565,10 @@ Hackathon Hackers' GitHub profiles
 - Michael Sung-Ho Park https://github.com/minimike511
 - Michael Urich https://github.com/mike-u
 - Michael Williams https://github.com/draringi
-- Michael Zhang https://github.com/failedxyz
+- Michael Zhang https://github.com/failedxyz _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20160405002334/https://github.com/failedxyz))_
 - Michelle Chiu https://github.com/michelle-chiu
 - Michelle Rojas https://github.com/mrojass
-- Mickey Wawrzyniak https://github.com/spejss
+- Mickey Wawrzyniak https://github.com/spejss _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20160405002417/https://github.com/spejss))_
 - Mihai Bujanca https://github.com/mihaibujanca
 - Mihir Trivedi https://github.com/mihirt
 - Mike Swift https://github.com/theycallmeswift
@@ -596,7 +598,7 @@ Hackathon Hackers' GitHub profiles
 - Nathan Moos https://github.com/moosingin3space
 - Nathaniel Baulch-Jones https://github.com/nattyxd
 - Nathaniel Lewis https://github.com/Teknoman117
-- Nathaniel Symer https://github.com/fhsjaagshs
+- Nathaniel Symer https://github.com/fhsjaagshs _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20160405002947/https://github.com/fhsjaagshs))_
 - Naveen Shukla https://github.com/naveenshukla
 - Navraj Narula https://github.com/navierula
 - Nazim Amin https://github.com/NazimAmin
@@ -609,7 +611,7 @@ Hackathon Hackers' GitHub profiles
 - Nicholas Kee https://github.com/nkkee
 - Nick Maxwell https://github.com/nickmaxwell10
 - Nick Poelma https://github.com/nwplayer123
-- Nick Roberts https://github.com/nickroberts404
+- Nick Roberts https://github.com/nickroberts404 _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20220707000234/https://github.com/nickroberts404))_
 - Nick Sahler https://github.com/nicksahler
 - Nick Sargente https://github.com/primis
 - Nick Zuber https://github.com/nickzuber
@@ -629,7 +631,7 @@ Hackathon Hackers' GitHub profiles
 - Nishil Shah https://github.com/nishilshah17
 - Nithi Narayanan https://github.com/nithi001
 - Noah Hradek https://github.com/nhrade/
-- Noga Raviv https://github.com/nogaraviv
+- Noga Raviv https://github.com/nogaraviv _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20220807165830/https://github.com/nogaraviv))_
 - Numaer Zaker https://github.com/numaer
 - Oindril Dutta https://github.com/duttaoindril
 - Omar Mujahid https://github.com/Omarmjhd
@@ -641,7 +643,7 @@ Hackathon Hackers' GitHub profiles
 - Parth Mehrotra https://github.com/Parth-Mehrotra
 - Pat Myron https://github.com/PatMyron
 - Patricia Hanus https://github.com/pxhanus
-- Patricia Kwamboka Okwena https://github.com/PatriciaOkwena
+- Patricia Kwamboka Okwena https://github.com/PatriciaOkwena _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20160405003843/https://github.com/PatriciaOkwena))_
 - Patricio Córdova https://github.com/patriciocordova
 - Paul Krishnamurthy https://github.com/paulkr
 - Pavleen Thukral https://github.com/Thepav
@@ -654,26 +656,26 @@ Hackathon Hackers' GitHub profiles
 - Prachi Bodas https://github.com/prbodas
 - Pradyuman Vig https://github.com/scyphi
 - Prajwal Kedilaya https://github.com/pjIowa
-- Pramesh Bajracharya https://github.com/Suzal3579
+- Pramesh Bajracharya https://github.com/Suzal3579 _(link no longer valid as of 30 December 2026)_
 - Pranav Chaudhari https://github.com/hahjoker
 - Pranay Pareek https://github.com/pranaypareek
 - Preston Mueller https://github.com/mathcolo
 - Prithvi Narasimhan https://github.com/prithvin
-- Purag Moumdjian https://github.com/purmou
+- Purag Moumdjian https://github.com/purmou _(link no longer valid as of 30 December 2026)_
 - Qile Wang https://github.com/AroundTheLines
 - Quim Llimona https://github.com/lemonzi
-- Rafa Moreno https://github.com/ralphie9224
+- Rafa Moreno https://github.com/ralphie9224 _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20160405004314/https://github.com/ralphie9224))_
 - Rafael Khan https://github.com/rafkhan
 - Rafayel Mkrtchyan https://github.com/MicBrain
 - Raghav Dua https://github.com/duaraghav8
 - Raghav Sood https://github.com/RaghavSood
 - Rahul Chaudhary https://github.com/rahulch95
-- Rahul Ranjan https://github.com/rahulrrixe
+- Rahul Ranjan https://github.com/rahulrrixe _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20160405004422/https://github.com/rahulrrixe))_
 - Rahul Tuteja https://github.com/doomers
 - Raja Sekar https://github.com/rajzshkr
 - Rajan Bhattarai https://github.com/cdrrazan
 - Rajat Bhageria https://github.com/RajatBhageria
-- Rajat Mehndiratta https://github.com/rajatmehndiratta
+- Rajat Mehndiratta https://github.com/rajatmehndiratta _(link no longer valid as of 30 December 2026)_
 - Rakesh Das https://github.com/rakeshdas1
 - Rakshit Pithadia https://github.com/rpithadia25
 - Ram Hari Dahal https://github.com/dahalram
@@ -687,13 +689,13 @@ Hackathon Hackers' GitHub profiles
 - Ravin Sardal https://github.com/randomite
 - Raymond Chung https://github.com/rchung95
 - Remy Goldschmidt https://github.com/taktoa
-- Riccardo Mutschlechner https://github.com/Ricky54326
+- Riccardo Mutschlechner https://github.com/Ricky54326 _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20190425052839/https://github.com/Ricky54326))_
 - Richard Chu https://github.com/churichard
 - Richard Higgins https://github.com/relh
 - Richard Kraaijenhagen https://github.com/riichard
 - Richard Yang https://github.com/elyrly
 - Rigved Tummala https://github.com/Rigabyte
-- Rikin Katyal https://github.com/rikinkatyal
+- Rikin Katyal https://github.com/rikinkatyal _(link no longer valid as of 30 December 2026)_
 - Rishi Dhanaraj https://github.com/rdhanaraj
 - Rishi Dua https://github.com/rishirdua
 - Ritvik Choudhary https://github.com/Ritvik1512
@@ -753,12 +755,12 @@ Hackathon Hackers' GitHub profiles
 - Sam Kantor https://github.com/S-Kantor
 - Sam Redmond https://github.com/sredmond
 - Samarth Sandeep https://github.com/gravityshouldbenaut
-- Samay Shamdasani https://github.com/samayshamdasani
-- Sameer Khoja https://github.com/samkho10/
+- Samay Shamdasani https://github.com/samayshamdasani _(link no longer valid as of 30 December 2026)_
+- Sameer Khoja https://github.com/samkho10/ _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20160405010222/https://github.com/samkho10/))_
 - Sameer Kumar http://sameerkumar.website
 - Sang Han https://github.com/jjangsangy
-- Sankarshan Vidyadhar Mudkavi https://github.com/Sankarshan-Mudkavi
-- Sarthak Munshi http://sarthakm.com/
+- Sankarshan Vidyadhar Mudkavi https://github.com/Sankarshan-Mudkavi _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20211003200238/https://github.com/Sankarshan-Mudkavi))_
+- Sarthak Munshi http://sarthakm.com/ _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20161018234544/http://sarthakm.com/))_
 - Sarthi Andley https://github.com/theSarthi
 - Sashank Thupukari https://github.com/helloworld
 - Saurav Keshari Aryal https://github.com/Saurav-K-Aryal
@@ -769,10 +771,10 @@ Hackathon Hackers' GitHub profiles
 - Sean Thomas Burke https://github.com/hawaiianchimp
 - Sebastian Merz https://github.com/sebastianmerz
 - Seer O'Salomon https://github.com/christianvermeulen
-- Sehmon Burnam https://github.com/yawkity
+- Sehmon Burnam https://github.com/yawkity _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20160405010507/https://github.com/yawkity))_
 - Selina Wang https://github.com/enigmacat
-- Selynna Sun https://github.com/ssun098
-- Seng Zhao Too https://github.com/sztoo
+- Selynna Sun https://github.com/ssun098 _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20160405010535/https://github.com/ssun098))_
+- Seng Zhao Too https://github.com/sztoo _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20221207191845/https://github.com/sztoo))_
 - Sergio Mattei Díaz https://github.com/ftxrc
 - Seth Feibus https://github.com/sethfork
 - Shaan Chawla https://github.com/shaantamchawla
@@ -781,7 +783,7 @@ Hackathon Hackers' GitHub profiles
 - Shail Shetye https://github.com/shetyeshail
 - Shakti Goap https://github.com/shaktigoap
 - Shana Azria https://github.com/shazria
-- Shane DeWael https://github.com/shanedewael
+- Shane DeWael https://github.com/shanedewael _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20190503033152/https://github.com/shanedewael))_
 - Shane Wilton https://github.com/shanewilton
 - Sharon Lin https://github.com/sharon-lin
 - Shashank Agarwal https://github.com/imshashank
@@ -793,19 +795,19 @@ Hackathon Hackers' GitHub profiles
 - Shiv Patel https://github.com/shivu , https://github.com/shivum
 - Shivam Sharma https://github.com/Shivams334
 - Shrey Gupta https://github.com/stormsurfer98
-- Shreyas Raman https://github.com/anubiann00b
+- Shreyas Raman https://github.com/anubiann00b _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20220129200247/https://github.com/anubiann00b))_
 - Shri Ganeshram https://github.com/shri
 - Shrinithi Narayanan https://github.com/nithinara
 - Shriya Nevatia https://github.com/shriyanevatia
-- Shriyash Jalukar https://github.com/infinitebattery7
+- Shriyash Jalukar https://github.com/infinitebattery7 _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20160405011024/https://github.com/infinitebattery7))_
 - Shruti Appiah https://github.com/shrutiappiah
 - Shubham Sawant https://github.com/moghya
 - Shubhangi Misra https://github.com/ShubhangiMisra
 - Shy Ruparel https://github.com/shy
 - Sid Dange https://github.com/siddhantdange
 - Simeon Videnov https://github.com/simeon
-- Simon Anatole Orlovsky https://github.com/simonorlovsky
-- Simran Preet Singh https://github.com/simransdsu
+- Simon Anatole Orlovsky https://github.com/simonorlovsky _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20160405011139/https://github.com/simonorlovsky))_
+- Simran Preet Singh https://github.com/simransdsu _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20160405011153/https://github.com/simransdsu))_
 - Sohaib Syed https://github.com/sohaibsyed95
 - Sourabh Shetty https://github.com/thesourabh
 - Sourav Biswas https://github.com/SravB
@@ -819,12 +821,12 @@ Hackathon Hackers' GitHub profiles
 - Stanley Zheng https://github.com/stanzheng
 - Stefan Aleksić https://github.com/coldsauce
 - Stephan Boyer https://github.com/boyers
-- Stephen Chen https://github.com/SCDevy
+- Stephen Chen https://github.com/SCDevy _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20160405011402/https://github.com/SCDevy))_
 - Stephen Greco https://github.com/gr3co
 - Stephen Pinkerton https://github.com/pinkerton
 - Stephen Song https://github.com/songstephen
 - Steve Dean https://github.com/stevenmdean
-- Steve Noonan https://github.com/airmanopus
+- Steve Noonan https://github.com/airmanopus _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20160405011516/https://github.com/airmanopus))_
 - Steven Bock https://github.com/dabockster
 - Steven Kneiser https://github.com/theshteves
 - Sudarshan Muralidhar https://github.com/sudssm
@@ -848,18 +850,18 @@ Hackathon Hackers' GitHub profiles
 - Thomas Erdmann https://github.com/tomerdmann
 - Thomas Lam https://github.com/thomaslam
 - Tian-Yuan Zhao https://github.com/tosfan4ever
-- Tiffany Zhong https://github.com/tiffanyzhong
+- Tiffany Zhong https://github.com/tiffanyzhong _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20160405011944/https://github.com/tiffanyzhong))_
 - Timotius Sitorus https://github.com/timotius02
 - TJ Horner https://github.com/tjhorner
 - TJ Kaur Bahia https://github.com/tbahia
 - Tolga Beser https://github.com/tolgab
-- Tom Koker https://github.com/tomkoker
+- Tom Koker https://github.com/tomkoker _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20160405012053/https://github.com/tomkoker))_
 - Tom Mc https://github.com/tkmcc
 - Tristan Rice https://github.com/d4l3k
 - Tristan Wiley https://github.com/TristanWiley
 - Tru Narla https://github.com/tnarla
-- Tu Tran https://github.com/tuvttran
-- Ty-Lucas Kelley https://github.com/tylucaskelley
+- Tu Tran https://github.com/tuvttran _(link no longer valid as of 30 December 2026)_
+- Ty-Lucas Kelley https://github.com/tylucaskelley _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20190429151116/https://github.com/tylucaskelley))_
 - Tyler Adams https://github.com/tjadams
 - Tyler Peterson https://github.com/Gingernaut
 - Tyler Riedal https://github.com/triedal
@@ -885,26 +887,26 @@ Hackathon Hackers' GitHub profiles
 - Vikas Parashar https://github.com/vikas-parashar
 - Vikrem https://github.com/vikrem
 - Vinay Hiremath https://github.com/vinayh
-- Vinayak Mehta https://github.com/vortex-ape
+- Vinayak Mehta https://github.com/vortex-ape _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20150411181331/https://github.com/vortex-ape))_
 - Vincent Yang https://github.com/YangVincent
 - Viraj Bhalara https://github.com/virajbhalala
 - Vishnu Ks https://github.com/hackerkid
 - Vishnu Ravi https://github.com/vishnuravi
 - Visrut Sudhakar https://github.com/vsudhakar
 - Wasim Thabraze https://github.com/waseem18
-- Will Beckman https://github.com/wbeckman9
+- Will Beckman https://github.com/wbeckman9 _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20160405012918/https://github.com/wbeckman9))_
 - Will Field-Thompson https://github.com/WFT
 - Will Strimling https://github.com/willium
-- William Cockburn https://github.com/Syrexide
+- William Cockburn https://github.com/Syrexide _(link no longer valid as of 30 December 2026)_
 - William Jagels https://github.com/wijagels
-- William Wnękowicz https://github.com/flysonic10
+- William Wnękowicz https://github.com/flysonic10 _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20160405013034/https://github.com/flysonic10))_
 - William Woodruff https://github.com/woodruffw
 - Wilson Ding https://github.com/dingwilson
 - Wilson Mitchell https://github.com/mitchellw
 - Wilson Zhao https://github.com/wilzh40
 - Winson Luk https://github.com/winsonluk
-- Xiao He  https://github.com/Cigarent
-- Yasmeen Roumie https://github.com/y4smeen
+- Xiao He  https://github.com/Cigarent _(link no longer valid as of 30 December 2026)_
+- Yasmeen Roumie https://github.com/y4smeen _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20160405013133/https://github.com/y4smeen))_
 - Yasyf Mohamedali https://github.com/yasyf
 - Yatin Gupta https://github.com/yatingupta10
 - Yuya Jeremy Ong https://github.com/yutarochan
